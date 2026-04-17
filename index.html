@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PodoCare — Clínica de Podología Profesional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="PodoCare inicio">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="15" stroke="#1E6FDB" stroke-width="2"/>
+          <path d="M10 20 Q13 10 16 14 Q19 18 22 12" stroke="#1E6FDB" stroke-width="2" stroke-linecap="round" fill="none"/>
+          <circle cx="16" cy="22" r="2" fill="#00B4D8"/>
+        </svg>
+        <span>PodoCare</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navMenu" role="list">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#contacto" class="btn btn--nav">Reservar cita</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <section class="hero" id="hero" aria-label="Banner principal">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__orb hero__orb--3"></div>
+      <div class="hero__grid"></div>
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__badge reveal-up">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="#00B4D8" stroke-width="1.5"/><path d="M4 7l2 2 4-4" stroke="#00B4D8" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Especialistas certificados
+      </div>
+      <h1 class="hero__title reveal-up delay-1">
+        Tu bienestar<br/>
+        <span class="hero__title--accent">empieza por los pies</span>
+      </h1>
+      <p class="hero__subtitle reveal-up delay-2">
+        Diagnóstico y tratamiento podológico avanzado con tecnología de última generación. Más de 15 años cuidando tu salud podal.
+      </p>
+      <div class="hero__actions reveal-up delay-3">
+        <a href="#contacto" class="btn btn--primary">Reservar cita</a>
+        <a href="#servicios" class="btn btn--ghost">Ver servicios</a>
+      </div>
+      <div class="hero__stats reveal-up delay-4">
+        <div class="hero__stat">
+          <span class="hero__stat-num" data-target="4800">0</span><span>+</span>
+          <span class="hero__stat-label">Pacientes</span>
+        </div>
+        <div class="hero__stat-divider" aria-hidden="true"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num" data-target="15">0</span><span>+</span>
+          <span class="hero__stat-label">Años de experiencia</span>
+        </div>
+        <div class="hero__stat-divider" aria-hidden="true"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num" data-target="98">0</span><span>%</span>
+          <span class="hero__stat-label">Satisfacción</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <div class="hero__card hero__card--main glass">
+        <div class="hero__card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E6FDB" stroke-width="1.8" stroke-linecap="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <p class="hero__card-title">Consulta rápida</p>
+        <p class="hero__card-sub">Tiempo de espera &lt; 15 min</p>
+      </div>
+      <div class="hero__card hero__card--float1 glass">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00B4D8" stroke-width="1.8" stroke-linecap="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22,4 12,14.01 9,11.01"/></svg>
+        <span>Tratamiento exitoso</span>
+      </div>
+      <div class="hero__card hero__card--float2 glass">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E6FDB" stroke-width="1.8" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <span>Cuidado personalizado</span>
+      </div>
+      <div class="hero__foot-wrap">
+        <svg class="hero__foot-svg" viewBox="0 0 160 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración de pie">
+          <ellipse cx="80" cy="200" rx="55" ry="55" fill="url(#foot-grad)" opacity="0.15"/>
+          <path d="M95 240 Q105 235 115 220 Q130 195 128 165 Q126 140 118 120 Q110 100 100 85 Q88 68 80 55 Q74 45 72 35 Q70 25 75 18 Q80 12 85 15 Q90 18 90 28 Q90 38 85 45" stroke="url(#stroke-grad)" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <path d="M85 45 Q80 50 72 52 Q64 54 58 58 Q50 63 46 72 Q40 85 42 100 Q44 118 50 133 Q58 152 60 170 Q62 188 65 205 Q68 220 72 232 Q76 242 80 246 Q85 248 90 244 Q95 240 95 240" stroke="url(#stroke-grad)" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <path d="M72 52 Q65 45 60 38 Q56 30 58 22 Q60 15 65 13 Q70 11 73 15 Q76 20 75 28 Q74 36 72 42" stroke="url(#stroke-grad)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.8"/>
+          <path d="M60 58 Q52 52 47 44 Q42 36 44 26 Q46 18 52 17 Q57 16 60 22 Q63 28 62 36 Q61 44 58 50" stroke="url(#stroke-grad)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.8"/>
+          <path d="M46 72 Q38 66 34 57 Q29 47 32 37 Q35 28 42 27 Q48 26 51 33 Q54 40 52 50 Q50 58 46 65" stroke="url(#stroke-grad)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.7"/>
+          <defs>
+            <linearGradient id="foot-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1E6FDB"/>
+              <stop offset="100%" stop-color="#00B4D8"/>
+            </linearGradient>
+            <linearGradient id="stroke-grad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1E6FDB"/>
+              <stop offset="100%" stop-color="#00B4D8"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="hero__foot-glow"></div>
+      </div>
+    </div>
+
+    <a href="#servicios" class="hero__scroll" aria-label="Ir a servicios">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section" id="servicios" aria-labelledby="servicios-title">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <span class="section__tag">Nuestros servicios</span>
+        <h2 class="section__title" id="servicios-title">Tratamientos podológicos<br/>de excelencia</h2>
+        <p class="section__desc">Ofrecemos una gama completa de servicios especializados para mantener la salud y el bienestar de tus pies.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card glass reveal-up" tabindex="0">
+          <div class="service-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3 class="service-card__title">Consulta podológica</h3>
+          <p class="service-card__desc">Evaluación completa del estado de salud de tus pies con diagnóstico personalizado y plan de tratamiento.</p>
+          <span class="service-card__link">Ver más →</span>
+        </article>
+
+        <article class="service-card glass reveal-up delay-1" tabindex="0">
+          <div class="service-card__icon service-card__icon--cyan">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M21 12c0 4.97-4.03 9-9 9S3 16.97 3 12 7.03 3 12 3s9 4.03 9 9z"/></svg>
+          </div>
+          <h3 class="service-card__title">Quiropodia</h3>
+          <p class="service-card__desc">Tratamiento y eliminación de callos, durezas, verrugas y uñas encarnadas con técnicas avanzadas e indoloras.</p>
+          <span class="service-card__link">Ver más →</span>
+        </article>
+
+        <article class="service-card glass reveal-up delay-2" tabindex="0">
+          <div class="service-card__icon service-card__icon--purple">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4.5 12.5l3 3 9-9"/><path d="M21 7.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11.5"/></svg>
+          </div>
+          <h3 class="service-card__title">Ortopodología</h3>
+          <p class="service-card__desc">Diseño y fabricación de plantillas ortopédicas personalizadas para corregir alteraciones en la marcha y pisada.</p>
+          <span class="service-card__link">Ver más →</span>
+        </article>
+
+        <article class="service-card glass reveal-up delay-1" tabindex="0">
+          <div class="service-card__icon service-card__icon--green">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3 class="service-card__title">Pie diabético</h3>
+          <p class="service-card__desc">Protocolo especializado de cuidado y prevención para pacientes diabéticos, evitando complicaciones graves.</p>
+          <span class="service-card__link">Ver más →</span>
+        </article>
+
+        <article class="service-card glass reveal-up delay-2" tabindex="0">
+          <div class="service-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <h3 class="service-card__title">Biomecánica</h3>
+          <p class="service-card__desc">Análisis de la marcha mediante plataforma de presiones y estudio dinámico para detectar patologías.</p>
+          <span class="service-card__link">Ver más →</span>
+        </article>
+
+        <article class="service-card glass reveal-up delay-3" tabindex="0">
+          <div class="service-card__icon service-card__icon--cyan">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="service-card__title">Podología deportiva</h3>
+          <p class="service-card__desc">Prevención y tratamiento de lesiones en deportistas. Optimización del rendimiento atlético.</p>
+          <span class="service-card__link">Ver más →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="section section--alt" id="nosotros" aria-labelledby="nosotros-title">
+    <div class="container about-grid">
+      <div class="about__visual reveal-left" aria-hidden="true">
+        <div class="about__img-wrap glass">
+          <div class="about__img-bg"></div>
+          <div class="about__img-inner">
+            <svg viewBox="0 0 240 300" fill="none" xmlns="http://www.w3.org/2000/svg" width="200" aria-hidden="true">
+              <rect x="20" y="20" width="200" height="260" rx="24" fill="url(#about-grad)" opacity="0.08"/>
+              <circle cx="120" cy="100" r="48" fill="url(#about-grad)" opacity="0.2"/>
+              <path d="M90 96 Q100 80 120 78 Q140 76 150 92 Q160 108 155 124 Q150 140 138 148 Q126 156 112 152 Q98 148 90 136 Q82 124 82 110 Q82 100 90 96z" fill="url(#about-grad)" opacity="0.5"/>
+              <circle cx="120" cy="100" r="30" fill="url(#about-grad)" opacity="0.6"/>
+              <path d="M108 100h24M120 88v24" stroke="white" stroke-width="3" stroke-linecap="round"/>
+              <path d="M60 180 Q90 165 120 168 Q150 171 180 180 Q195 190 190 210 Q185 230 168 238 Q148 248 120 246 Q92 244 72 234 Q55 224 52 208 Q50 192 60 180z" fill="url(#about-grad)" opacity="0.3"/>
+              <path d="M85 200 Q95 185 115 186 Q135 187 148 200" stroke="url(#about-grad)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.8"/>
+              <defs>
+                <linearGradient id="about-grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#1E6FDB"/>
+                  <stop offset="100%" stop-color="#00B4D8"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="about__badge glass">
+            <span class="about__badge-num">+15</span>
+            <span class="about__badge-text">Años de<br/>experiencia</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__content reveal-right">
+        <span class="section__tag">Sobre nosotros</span>
+        <h2 class="section__title" id="nosotros-title">Expertos en salud podológica con vocación de servicio</h2>
+        <p class="about__text">En PodoCare llevamos más de 15 años dedicados exclusivamente a la salud de tus pies. Nuestro equipo de podólogos certificados combina experiencia clínica con tecnología de vanguardia para ofrecerte el tratamiento más eficaz y personalizado.</p>
+        <p class="about__text">Creemos que cada paciente es único. Por eso, desarrollamos protocolos de atención individualizados que garantizan resultados óptimos y un cuidado integral de tu salud podológica.</p>
+        <ul class="about__features" role="list">
+          <li class="about__feature">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E8F2FF"/><path d="M8 12l3 3 5-5" stroke="#1E6FDB" stroke-width="2" stroke-linecap="round"/></svg>
+            Equipo multidisciplinar certificado
+          </li>
+          <li class="about__feature">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E8F2FF"/><path d="M8 12l3 3 5-5" stroke="#1E6FDB" stroke-width="2" stroke-linecap="round"/></svg>
+            Tecnología de diagnóstico avanzada
+          </li>
+          <li class="about__feature">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E8F2FF"/><path d="M8 12l3 3 5-5" stroke="#1E6FDB" stroke-width="2" stroke-linecap="round"/></svg>
+            Protocolos de higiene certificados
+          </li>
+          <li class="about__feature">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E8F2FF"/><path d="M8 12l3 3 5-5" stroke="#1E6FDB" stroke-width="2" stroke-linecap="round"/></svg>
+            Atención personalizada sin esperas
+          </li>
+        </ul>
+        <a href="#contacto" class="btn btn--primary">Conoce al equipo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="section" id="proceso" aria-labelledby="proceso-title">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <span class="section__tag">¿Cómo trabajamos?</span>
+        <h2 class="section__title" id="proceso-title">Tu proceso de atención en 4 pasos</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal-up">
+          <div class="step__num" aria-hidden="true">01</div>
+          <h3 class="step__title">Reserva tu cita</h3>
+          <p class="step__desc">Online, por teléfono o presencialmente. Confirmación inmediata y recordatorio automático.</p>
+        </div>
+        <div class="step__arrow" aria-hidden="true">→</div>
+        <div class="step reveal-up delay-1">
+          <div class="step__num" aria-hidden="true">02</div>
+          <h3 class="step__title">Diagnóstico</h3>
+          <p class="step__desc">Evaluación completa con tecnología de diagnóstico y análisis de tu historial clínico.</p>
+        </div>
+        <div class="step__arrow" aria-hidden="true">→</div>
+        <div class="step reveal-up delay-2">
+          <div class="step__num" aria-hidden="true">03</div>
+          <h3 class="step__title">Tratamiento</h3>
+          <p class="step__desc">Plan personalizado ejecutado por especialistas certificados con técnicas indoloras.</p>
+        </div>
+        <div class="step__arrow" aria-hidden="true">→</div>
+        <div class="step reveal-up delay-3">
+          <div class="step__num" aria-hidden="true">04</div>
+          <h3 class="step__title">Seguimiento</h3>
+          <p class="step__desc">Control periódico y recomendaciones preventivas para mantener la salud de tus pies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="section section--alt" id="testimonios" aria-labelledby="testimonios-title">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <span class="section__tag">Testimonios</span>
+        <h2 class="section__title" id="testimonios-title">Lo que dicen nuestros pacientes</h2>
+      </div>
+      <div class="testimonials-grid">
+        <article class="testimonial glass reveal-up" aria-label="Testimonio de María García">
+          <div class="testimonial__stars" aria-label="5 estrellas">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <blockquote class="testimonial__text">"Llevaba años con dolor de talón. Tras el diagnóstico y las plantillas personalizadas de PodoCare, el cambio fue inmediato. Profesionales increíbles."</blockquote>
+          <footer class="testimonial__author">
+            <div class="testimonial__avatar" aria-hidden="true">MG</div>
+            <div>
+              <p class="testimonial__name">María García</p>
+              <p class="testimonial__role">Paciente desde 2020</p>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testimonial glass reveal-up delay-1" aria-label="Testimonio de Carlos Ruiz">
+          <div class="testimonial__stars" aria-label="5 estrellas">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <blockquote class="testimonial__text">"Como diabético, el cuidado de mis pies es fundamental. El protocolo de pie diabético de PodoCare me da total tranquilidad. Muy recomendable."</blockquote>
+          <footer class="testimonial__author">
+            <div class="testimonial__avatar testimonial__avatar--cyan" aria-hidden="true">CR</div>
+            <div>
+              <p class="testimonial__name">Carlos Ruiz</p>
+              <p class="testimonial__role">Paciente desde 2019</p>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testimonial glass reveal-up delay-2" aria-label="Testimonio de Laura Martínez">
+          <div class="testimonial__stars" aria-label="5 estrellas">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <blockquote class="testimonial__text">"Empecé con lesiones de running y ahora tengo plantillas que han mejorado completamente mi rendimiento. ¡El equipo de biomecánica es excepcional!"</blockquote>
+          <footer class="testimonial__author">
+            <div class="testimonial__avatar testimonial__avatar--purple" aria-hidden="true">LM</div>
+            <div>
+              <p class="testimonial__name">Laura Martínez</p>
+              <p class="testimonial__role">Paciente desde 2022</p>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section" id="contacto" aria-labelledby="contacto-title">
+    <div class="container contact-grid">
+      <div class="contact__info reveal-left">
+        <span class="section__tag">Contacto</span>
+        <h2 class="section__title" id="contacto-title">Reserva tu cita hoy mismo</h2>
+        <p class="contact__desc">Estamos aquí para ayudarte. Contáctanos por cualquier vía o rellena el formulario y te llamamos en menos de 24h.</p>
+        <ul class="contact__list" role="list">
+          <li class="contact__item">
+            <div class="contact__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E6FDB" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.53 2 2 0 0 1 3.62 1.37h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.99 16.92z"/></svg>
+            </div>
+            <div>
+              <p class="contact__label">Teléfono</p>
+              <a href="tel:+34912345678" class="contact__value">+34 912 345 678</a>
+            </div>
+          </li>
+          <li class="contact__item">
+            <div class="contact__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E6FDB" stroke-width="2" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <p class="contact__label">Email</p>
+              <a href="mailto:info@podocare.es" class="contact__value">info@podocare.es</a>
+            </div>
+          </li>
+          <li class="contact__item">
+            <div class="contact__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E6FDB" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <p class="contact__label">Dirección</p>
+              <p class="contact__value">Calle de la Salud 42, Madrid</p>
+            </div>
+          </li>
+          <li class="contact__item">
+            <div class="contact__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E6FDB" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+            </div>
+            <div>
+              <p class="contact__label">Horario</p>
+              <p class="contact__value">Lun–Vie: 9:00–20:00 · Sáb: 9:00–14:00</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form glass reveal-right" id="contactForm" novalidate aria-label="Formulario de reserva">
+        <h3 class="contact-form__title">Solicitar cita</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre" class="form-label">Nombre <span aria-hidden="true">*</span></label>
+            <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Tu nombre" autocomplete="given-name" required aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label for="apellidos" class="form-label">Apellidos <span aria-hidden="true">*</span></label>
+            <input type="text" id="apellidos" name="apellidos" class="form-input" placeholder="Tus apellidos" autocomplete="family-name" required aria-required="true" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email" class="form-label">Email <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" class="form-input" placeholder="tu@email.com" autocomplete="email" required aria-required="true" />
+        </div>
+        <div class="form-group">
+          <label for="telefono" class="form-label">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" class="form-input" placeholder="+34 600 000 000" autocomplete="tel" />
+        </div>
+        <div class="form-group">
+          <label for="servicio" class="form-label">Servicio de interés</label>
+          <select id="servicio" name="servicio" class="form-input form-select">
+            <option value="">Selecciona un servicio</option>
+            <option>Consulta podológica</option>
+            <option>Quiropodia</option>
+            <option>Ortopodología</option>
+            <option>Pie diabético</option>
+            <option>Biomecánica</option>
+            <option>Podología deportiva</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mensaje" class="form-label">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" class="form-input form-textarea" placeholder="Cuéntanos brevemente tu caso..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+          <span class="btn__text">Enviar solicitud</span>
+          <svg class="btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22,2 15,22 11,13 2,9"/></svg>
+        </button>
+        <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#D1FAE5"/><path d="M8 12l3 3 5-5" stroke="#059669" stroke-width="2" stroke-linecap="round"/></svg>
+          ¡Solicitud enviada! Te contactaremos pronto.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="nav__logo footer__logo" aria-label="PodoCare inicio">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="15" stroke="#60A5FA" stroke-width="2"/><path d="M10 20 Q13 10 16 14 Q19 18 22 12" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="16" cy="22" r="2" fill="#00B4D8"/></svg>
+          <span>PodoCare</span>
+        </a>
+        <p class="footer__tagline">Tu salud podológica, nuestra pasión.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Navegación footer">
+        <h4 class="footer__nav-title">Servicios</h4>
+        <ul role="list">
+          <li><a href="#servicios">Consulta podológica</a></li>
+          <li><a href="#servicios">Quiropodia</a></li>
+          <li><a href="#servicios">Ortopodología</a></li>
+          <li><a href="#servicios">Biomecánica</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__nav" aria-label="Navegación clínica">
+        <h4 class="footer__nav-title">Clínica</h4>
+        <ul role="list">
+          <li><a href="#nosotros">Sobre nosotros</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#contacto">Reservar cita</a></li>
+        </ul>
+      </nav>
+      <div class="footer__contact">
+        <h4 class="footer__nav-title">Contacto</h4>
+        <address>
+          <p>Calle de la Salud 42</p>
+          <p>28001 Madrid, España</p>
+          <a href="tel:+34912345678">+34 912 345 678</a>
+          <a href="mailto:info@podocare.es">info@podocare.es</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 PodoCare. Todos los derechos reservados.</p>
+      <p>Diseñado con cuidado para tu salud</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
